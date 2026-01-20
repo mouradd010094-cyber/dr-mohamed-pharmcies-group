@@ -1,0 +1,82 @@
+div
+{
+    background-color: burlywood;
+    text-align: center;
+    margin: 20px;
+
+    justify-content: flex-start;
+    margin: 60px;
+    gap: 20PX;
+    margin-top: 20px;
+}
+ul
+{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    justify-content: flex-end;
+    font-size: x-large;
+    cursor: pointer;
+}
+p
+{
+    font-size: x-large;
+}
+body
+{
+    background-color: darkblue;
+    background-image: url(../9.jpg);
+    background-size: contain;
+    height: 600px;
+}
+h1
+{
+    text-align: center;
+    color: blue;
+}
+input
+{
+    font-size: x-large;
+    text-align: center;
+}
+.all
+{
+    color: blue;
+    background-image: url(../11.jpg);
+    margin: 25px;
+}
+a
+{
+    font-size: x-large;
+}
+button
+{
+    font-size: x-large;
+    gap: 20PX;
+}
+p
+{
+    font-weight: 900;
+}
+h1
+{
+    font-weight: 900;
+    font-style: italic;
+}
+.parent {
+    background-color: aqua;
+    display: flex;
+    gap: 10px; /* مسافة بينهم */
+}
+
+.parent div {
+    background-color: red;
+    text-align: center;
+    width: 100px;
+    height: 100px;
+}
+img
+{
+    float: right;
+}
